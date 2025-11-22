@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "17f2",
+      "name": "Gowthamkrishna p",
+      "age": "21",
+      "gender": "male",
+      "phone": "1234567890",
+      "height": "181",
+      "weight": "75",
+      "goal": "muscle gai n"
+    },
+    {
+      "id": "af75",
+      "name": "shamil",
+      "age": "22",
+      "gender": "other",
+      "phone": "1234567890",
+      "height": "10000",
+      "weight": "999999",
+      "goal": "six pack"
+    }
+  ]
+}
